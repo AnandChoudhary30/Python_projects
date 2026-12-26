@@ -24,6 +24,6 @@ Method 2: bulk upload from dataframe. Note: .tosql function used to upload data 
 You can decide to choose either of method to upload data into database. Both method are appending the data.
 
 You can contact me for any query or looking forward to hire me for Full time or contract job.
-Contact:
+Contact: 
 Email: anand108ch@gmail.com
 LinkedIn: https://www.linkedin.com/in/anandchoudhary16/
