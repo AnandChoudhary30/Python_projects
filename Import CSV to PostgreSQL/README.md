@@ -2,7 +2,7 @@
 This code is a sample of how ETL workflow can be designed using Python. The code works in 3 stages as mentioned below:
 <strong>
 <ul>
-    <li>Stage 1: Generate CSV file having some sample records using Random function will be generate.</li>
+    <li>Stage 1: Generate CSV file having some sample records</li>
     <li>Stage 2: Data Transformation</li>
     <li>Stage 3: Upload Data into PostgreSQL table (append)</li>
 </ul>
