@@ -14,7 +14,7 @@ DB_HOST = 'localhost'
 DB_PORT = 5432
 DB_USER = 'postgres'
 DB_PASSWORD = 'xxxx' # replace xxxx with your database password, if there is no password then just remove text xxxx from ''
-DB_NAME = 'db_FinTransaction'
+DB_NAME = 'db_FinTransaction' # replace this with your database name
 engine = create_engine('postgresql+psycopg2://'+ DB_USER +':'+ DB_PASSWORD +'@localhost:5432/' + DB_NAME)
 
 def connect_db():
@@ -43,7 +43,7 @@ def create_sample_csv_data():
     print("Sample CSV file "+ CSV_File + "created!")
     return CSV_File
 
-# instead of working on file export csv data into dataframe
+# Export csv data into dataframe. Here I have not used file as source of data upload into database as this is slow process
 def extract_data_from_csv(csv_file_path):
     """Extract: Load data from CSV file (simulating download from external source)"""
     try:
@@ -128,7 +128,7 @@ def run_etl_pipeline():
     create_sample_csv_data()
 
     # Extract
-    raw_data = extract_data_from_csv('raw_transactions.csv')
+    raw_data = extract_data_from_csv(CSV_File)
     print("Stage 1: raw data extracted!")
 
     # Transform
