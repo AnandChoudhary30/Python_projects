@@ -8,6 +8,7 @@ from datetime import datetime
 
 # Initials
 CSV_File = 'raw_transactions.csv'
+
 # Database connection parameters
 DB_HOST = 'localhost'
 DB_PORT = 5432

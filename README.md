@@ -25,5 +25,5 @@ You can decide to choose either of method to upload data into database. Both met
 
 You can contact me for any query or looking forward to hire me for Full time or contract job.
 Contact:
-email: anand108ch@gmail.com
+Email: anand108ch@gmail.com
 LinkedIn: https://www.linkedin.com/in/anandchoudhary16/
