@@ -13,7 +13,7 @@ CSV_File = 'raw_transactions.csv'
 DB_HOST = 'localhost'
 DB_PORT = 5432
 DB_USER = 'postgres'
-DB_PASSWORD = 'Time1234'
+DB_PASSWORD = 'xxxx' # replace xxxx with your database password, if there is no password then just remove text xxxx from ''
 DB_NAME = 'db_FinTransaction'
 engine = create_engine('postgresql+psycopg2://'+ DB_USER +':'+ DB_PASSWORD +'@localhost:5432/' + DB_NAME)
 
@@ -142,8 +142,6 @@ def run_etl_pipeline():
     print("Stage 3: ETL Pipeline completed successfully!")
 
     return transformed_data
-
-
 
 # Execution starts from here
 if __name__ == '__main__':
